@@ -17,6 +17,22 @@
     "skipLibCheck": true,
     "strict": true,
     "strictPropertyInitialization": false,
-    "types": ["vitest/globals", "node"]
-  }
+    "types": [
+      "node"
+    ],
+    "rootDir": "./src"
+  },
+  "references": [
+    {
+      "path": "../lib-infrastructure/libs/jest-preset"
+    }
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "test",
+    "**/*.spec.ts",
+    "**/*.e2e.spec.ts",
+    "**/*.integration.spec.ts"
+  ]
 }

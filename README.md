@@ -59,6 +59,6 @@ curl localhost:3000/users/42
 ## Test
 
 ```bash
-npm test             # unit (Vitest, chạy được trên Node 22)
-npm run test:e2e     # HTTP thật bằng supertest
+npm exec -- nx run service-discovery:test  # Jest + ts-jest, source specs; Node >=24.9
+npm exec -- nx run-many -t test:e2e -p service-discovery  # real HTTP through supertest
 ```
