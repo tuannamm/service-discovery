@@ -17,12 +17,13 @@
     "skipLibCheck": true,
     "strict": true,
     "strictPropertyInitialization": false,
-    "types": [
-      "node"
-    ],
+    "types": ["node"],
     "rootDir": "./src"
   },
   "references": [
+    {
+      "path": "../lib-infrastructure/libs/observability"
+    },
     {
       "path": "../lib-infrastructure/libs/jest-preset"
     }
